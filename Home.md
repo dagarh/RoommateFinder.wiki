@@ -14,12 +14,34 @@ Success for this project is defined by its ability to effectively match users wi
 ## Communications Plan
 
 ### Working team meetings
-These meetings form the core of the team's collaboration and can be used for brainstorming, pair-programming, debugging, prototyping, internal reviews of each other's work, etc.  Except for the weekly status meetings, these are done without the manager's (the instructor) involvement.   Often it can be done by the team during the time of the scheduled class while other teams are having status meetings, but this may not be convenient if the team is a hybrid mix where some members are on campus while others are remote.   
 
-Whether you have your working meetings during class time or not, each team should also agree upon some recurring time(s) when to meet to work as a group in case it is needed. State here what has been agreed upon for the working team meetings.
+-Days: Wednesday, 
+-Time: 8:30- 9:30
+- Location: On-campus/ zoom
 
 ### Issues meetings
-If a problem does arise, never surprise your manager. Schedule a meeting at his or her earliest convenience. This section describes how alerts will arise and the governance of when to trigger an alert - usually after a discussion at a working team meeting.
+Identification of Issues:
+- Issues can be identified by any team member during any phase of the project.
+- Common issues may include technical challenges, delays in the project timeline, resource constraints, or conflicts within the team.
+
+Initial Discussion and Attempted Resolution:
+- Once an issue is identified, the team member should bring it up during the next scheduled working team meeting.
+- The team will discuss the issue, potential impacts, and possible solutions. An attempt will be made to resolve the issue within the team's capacity.
+
+Criteria for Triggering an Alert:
+- If the issue cannot be resolved internally within one or two working team meetings, or if it poses a significant risk to the project's timeline, quality an alert will be triggered.
+
+Scheduling a Meeting with the Manager:
+- Upon deciding to trigger an alert, the team leader or the member who identified the issue will schedule a meeting with the manager at the earliest convenience.
+- The meeting request will include a brief description of the issue, its potential impacts, and any solutions or recommendations the team has already considered.
+
+Preparation for the Meeting:
+- The team will prepare a concise presentation or report detailing the issue, including background information, analysis, attempted solutions, and any relevant data or evidence.
+- The presentation will also outline the assistance or decision needed from the manager to resolve the issue.
+
+During the Meeting:
+- The issue will be presented clearly and professionally, with an emphasis on its impact on the project and proposed solutions.
+- The team will engage in a constructive discussion with the manager, seeking guidance, decisions, or resources to address the problem.
 
 ### Status meetings
 Status meetings are meetings where the project manager and/or project leader reports on status to the instructor.   These will occur weekly over the duration of the project during scheduled class time with the entire team present so they can all speak to any questions of status to the instructor.
@@ -29,7 +51,9 @@ Status meetings are meetings where the project manager and/or project leader rep
 Look forward for the next 10 to 13 weeks and plan out a set of target milestones (estimated) that the team expects to meet over the duration of the project, culminating in the final presentation at the end of the semester.
 
 ## Risks
-Describe any risks that you see for this project, and how they will be track and monitored.
+- Complexity of the Matching Algorithm: Developing a sophisticated algorithm that accurately matches roommates based on various preferences and criteria can be technically challenging.
+- Data Privacy and Security: Handling user data, especially personal and lifestyle information, requires stringent security measures to prevent breaches and protect user privacy.
 
 ## Assumptions 
-State any assumptions you have about this project.
+- Users will be willing to provide detailed personal and lifestyle information during the signup process.
+- Users prefer to use an app or online platform for finding roommates over traditional methods or social networks.
