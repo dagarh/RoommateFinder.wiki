@@ -1,20 +1,15 @@
 ## Project Overview
-This is where you would provide a brief description of the project, at most 2 paragraphs.  Describe what is the problem you are trying to solve and how your solution will address the problem.  Describe what success looks like for this project.
+The "Roommate Finder" addresses the challenge of finding suitable shared living arrangements, a task that is often time-consuming, stressful, and fraught with uncertainty. Many individuals, particularly students and young professionals, face difficulties in locating compatible roommates, leading to uncomfortable living situations and potential conflicts. Our solution aims to simplify and revolutionize this process through a user-friendly, secure, and intelligent platform. By leveraging detailed lifestyle questionnaires and a sophisticated matching algorithm, "Roommate Finder" connects users with potential roommates who share similar habits, preferences, and lifestyles. This approach not only streamlines the search process but also significantly increases the likelihood of harmonious cohabitation.
+
+Success for this project is defined by its ability to effectively match users with compatible roommates, leading to stable and satisfying shared living experiences. It will be measured by user satisfaction rates, the number of successful roommate pairings, and positive feedback indicating reduced conflict and improved quality of life. Additionally, user engagement levels, including active profiles and interaction rates within the app, will serve as key indicators of success. Ultimately, the project's triumph will be reflected in its contribution to building a sense of community and belonging among users, transforming the way people approach and experience shared living.
 
 ## Roles
 
-The roles vary for each type of product and, for small project teams, folks will serve multiple roles.  Provide first names of the individuals that will take on each role. This is a list of common roles:
-
-- Project Lead:
-- Project Manager:
-- Development Lead:
-- Architect:
-- Developers:
-- DevOps lead:
-- Test Lead:
-- UX Designer:
-- Risk Management:
-- Requirements Engineer:
+- Backend Developer: Himanshu Dagar
+- Project Manager: Jessica Patwa
+- Front End Develop: Kartheek Reddy Bandi
+- Backend Developer: Vaibhav Chauthe
+- Full Stack Developer: Vishwesh Malur Somashekar
 
 ## Communications Plan
 
