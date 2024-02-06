@@ -1,7 +1,20 @@
 # Overview
 # Technology Stack
 ## Languages
+- React.js​
+- CSS​
+- TypeScript​
+- MySql​
+- Spring Boot​
+- Spring Data JPA​
+- Hibernate​
 ## Tools
+- Firebase​
+- Expo​
+- Swagger​
+- API Gateway​
+- Spring REST​
+
 ## Infrastructure
 # Solution Design
 ## High-level Context view
