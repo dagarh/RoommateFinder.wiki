@@ -1,4 +1,4 @@
-# Project {NAME-OF-PROJECT} Status Update
+# Roommate Finder Status Update
 ## END of Sprint 1
 ## Date:  2024-02-14 - 2024-02-28
 ## Major Project Feature Summary:
