@@ -40,8 +40,7 @@
   - **Completion Status**: The frontend of the app is operational on Expo, featuring fully functional signup and login pages. These pages are integrated with Firebase authentication to provide users with a secure and straightforward method to access the app.
 
 ## Team Status Summary:
-describe here in general what the team is focused on.  For example:
-The team will continue with the development of the expense report feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
+The team will continue with the development of the Profile Management feature, completing the REST API for storing the user data. Also, resolving any issues identified in the application.
 
 ## Team Goals for the upcoming week: 
 a) Completing the REST API for storing the user data along with  additional fields that we discussed today
@@ -79,15 +78,15 @@ b) Creating the MySQL tables and queries for both the above APIs
 
 * **Kartheek Reddy Bandi**: Created Login and Signup Page Authenticated with firebase
 
-  **Next week:**  
+  **Next week:**  Creating settings page (FrontEnd)
 
 * **Vaibhav Chauthe**: Work in progress on feed list ( home page ) - Backend
 
-  **Next week:** 
+  **Next week:** work on Post feed API and get feed API (Backend)
 
 * **Vishwesh Malur Somashekar**: Creating user preference questions in signup page
 
-  **Next week:** 
+  **Next week:** creating Profile page (FrontEnd)
 
 ## Past week team activities:
 * Working group meeting (ALL) 02/26/2024
