@@ -51,9 +51,18 @@ b) Creating the REST API for storing the user preferences data
 
 b) Creating the MySQL tables and queries for both the above APIs
 
-* **Jessica Patwa**: 
+* **Jessica Patwa**: 1) Creation of Original JIRA board with epics and user stories
+2) User Requirement Analysis of Roommate Finder (Part 1) - main focus on following: Login Page, Profile Page , lifestyle & housing preferences collection
+3) weekly sprint meeting 14th Feb 
+4) sprint review meeting - 25th Feb 
+5) re creation of JIRA board (due to somebody put our original board to trash)
 
-  **Next week:** 
+  **Next week:** 1) retrospective meeting of sprint 1 : 29th Feb (tentative)
+2) requirement analysis part 2 ( focus on Room Listings and Postings)
+3) requirement analysis part 3 ( focus on Communication tools-chatting page)
+4) weekly meetings- March 5 (tentative) 
+5) sprint review meeting ( 14 March) 
+6) retrospective meeting of sprint 2 (March 18)
 
 * **Kartheek Reddy Bandi**: Created Login and Signup Page Authenticated with firebase
 
