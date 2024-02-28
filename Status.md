@@ -24,7 +24,20 @@
 
 ## Current Project Status Summary:   🔶
 
-describe the overall status of the project, for example:  The project is close to complete, only fixing bugs. Enhancement of the product detail gathering is completed. We will test everything on development and then we will deploy it in production and run the final test.
+#### User Requirement Analysis of Roommate Finder
+- **Completion Status**: The User Requirement Analysis phase for the Roommate Finder app has been finalized. 
+
+#### Backend Development
+- **Spring Boot Backend Server with MySQL Database**
+  - **Completion Status**: The setup of the Spring Boot Backend server, integrated with a MySQL database, is complete. This backend infrastructure is designed to support the application's data storage, management, and retrieval needs
+
+- **Development of REST API for User Data Storage**
+  - **Completion Status**: The development of the REST API has started, focusing on storing user data securely and efficiently. This API will facilitate the communication between the frontend and the database, enabling seamless data flow and manipulation.
+  - **Next Steps**: Completion of the REST API development, followed by rigorous testing 
+
+#### Frontend Development
+- **App Running on Expo with Signup and Login Pages**
+  - **Completion Status**: The frontend of the app is operational on Expo, featuring fully functional signup and login pages. These pages are integrated with Firebase authentication to provide users with a secure and straightforward method to access the app.
 
 ## Team Status Summary:
 describe here in general what the team is focused on.  For example:
