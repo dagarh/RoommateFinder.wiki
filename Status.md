@@ -22,7 +22,7 @@
 | Profile Management | ⛔️ | 0% |
 
 
-## Current Project Status Summary:   (indicate here if the overall project is GREEN, AMBER or RED)
+## Current Project Status Summary:   🔶
 
 describe the overall status of the project, for example:  The project is close to complete, only fixing bugs. Enhancement of the product detail gathering is completed. We will test everything on development and then we will deploy it in production and run the final test.
 
