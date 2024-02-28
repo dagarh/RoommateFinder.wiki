@@ -1,6 +1,6 @@
-# Project {Roommate Finder} Status Update
-## {MID} or {END} of Sprint X
-## Date:  2022-MM-DD - 2022-MM-DD
+# Project {NAME-OF-PROJECT} Status Update
+## END of Sprint 1
+## Date:  2024-02-14 - 2024-02-28
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -12,19 +12,14 @@
 
 **Major Project Feature % completed to date**
 
-include here the list of major features of the project that are in scope to be completed by the end of the semester.  
-
-This is NOT a list of activities.  Activities change each week as they are completed.  These are the list of product features.  Product features do not change.  This list of features should remain the same for the entirety of the project, the only thing that will change will be the percentage complete.
-
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| Sign Up / Sign In | ✅ | 100% |
-| Edit/delete a item or set as used | ✅ | 100% |
-| Notification feature - notify the user when an item is about to expire | ✅ | 100% |
-| Barcode scanning  | ⛔️ | 0% |
-| Add expired item feature | 🔶 | 50% |
-| Estimation fetaure - estimates the expiration date based on the product category type | 🔶 | 25% |
-| ... | ✅ | 100% |
+| Sign Up  | ✅ | 100% |
+| Sign In with user preference | ✅ | 70% |
+| Room Listings and Posting | ⛔️ | 0% |
+| Matching Algorithm | ⛔️ | 0% |
+| In-App Chatting  | ⛔️ | 0% |
+| Profile Management | ⛔️ | 0% |
 
 
 ## Current Project Status Summary:   (indicate here if the overall project is GREEN, AMBER or RED)
@@ -36,46 +31,47 @@ describe here in general what the team is focused on.  For example:
 The team will continue with the development of the expense report feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
 
 ## Team Goals for the upcoming week: 
-describe what are the goals of the team in the upcoming week, for example:
-- Integration of expense report feature on the front end.
-- Writing unit tests.
+a) Completing the REST API for storing the user data along with  additional fields that we discussed today
+
+b) Creating the REST API for storing the user preferences data
+
+c) Creating the MySQL tables and queries for both the above APIs
+
+
 
 
 ## Individual Team Member Status:
-describe what the team members are working on in the past week, how they are progressing, what they plan to do in the upcoming week.
+* **Himanshu Dagar**: a) Setting up the Spring Boot Backend server along with the MySQL database 
 
-* **Alice**: Working on the expense report feature. Writing unit testing.
+b) Started on developing the REST API for storing the user data
     
-  **Next week:** Deploy the expense report and write automated testing.
+  **Next week:** a) Completing the REST API for storing the user data along with  additional fields that we discussed today
 
-* **Bob**: Bug solving and writing unit test.
+b) Creating the REST API for storing the user preferences data
 
-  **Next week:** Continue Writing unit tests and Bug fixing.
+b) Creating the MySQL tables and queries for both the above APIs
 
-* **Carlos**: Worked on the Enhancing the product detail gathering.
+* **Jessica Patwa**: 
 
-  **Next week:**  Continue Writing unit tests and deploy the Enhancing the product detail gathering endpoint on staging.
+  **Next week:** 
 
-* **Divyesh**: Manually testing the application.
+* **Kartheek Reddy Bandi**: Created Login and Signup Page Authenticated with firebase
 
-  **Next week:** Resolve the issue that occurred on the pipeline. Then continue monitoring the pipelines and manual testing the 
-                 application.
+  **Next week:**  
 
-* **Emol**: Created project status reports. Conducted Status meetings with the team and ran the manual test on the 
-              features developed.
+* **Vaibhav Chauthe**: Work in progress on feed list ( home page ) - Backend
 
-  **Next week:** Trail of usability testing of the system. Updating final report.
+  **Next week:** 
+
+* **Vishwesh Malur Somashekar**: Creating user preference questions in signup page
+
+  **Next week:** 
 
 ## Past week team activities:
-describe what the team activities were (meetings, discussions, etc)
-
-Description of activities in the past week, the date, and who was involved
-
-* Working group meeting (ALL) 04/15/2022
-* Pair programming & debugging (Bob & Carlos) 04/17/2022
+* Working group meeting (ALL) 02/26/2024
+* Pair programming (Karthik & Vishwesh) 02/26/2024
 
 ## Team Project Decisions:
-describe any major decisions taken by the team in the past week
 
 * No changes since last week
 
