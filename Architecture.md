@@ -23,10 +23,13 @@ Here is a sample view:
 <img width="909" alt="Screenshot 2024-02-06 at 5 10 31 PM" src="https://github.com/dagarh/RoommateFinder/assets/55580232/974eafbe-dff4-4fa4-b70c-939f6b292871">
 
 # Container view
-![aa](https://github.com/dagarh/RoommateFinder/assets/55580232/6140b6f7-8b58-4cfe-88ad-0364f60200aa)
+
+![container update-new](https://github.com/dagarh/RoommateFinder/assets/55580232/bd0a6cb4-c45d-4918-9dbb-670bc962fb61)
+
 
 # System Context diagram
-![WhatsApp Image 2024-02-06 at 20 11 20_ac87013b](https://github.com/dagarh/RoommateFinder/assets/55580232/20cfd74f-a9b9-4d76-ba2a-f7bdaba56b5e)
+
+![WhatsApp Image 2024-02-28 at 19 59 20_567029c8-new](https://github.com/dagarh/RoommateFinder/assets/55580232/7d344563-39e1-4d69-8776-b6b770b7beaa)
 
 # Non-functional requirements
 - Accessibility: Our solution will follow Web Content Accessibility Guidelines (WCAG) to ensure it's usable by as many people as possible
