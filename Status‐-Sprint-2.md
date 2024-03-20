@@ -1,6 +1,6 @@
-# Project {NAME-OF-PROJECT} Status Update
-## {MID} or {END} of Sprint X
-## Date:  2022-MM-DD - 2022-MM-DD
+# Roommate Finder Status Update
+## END of Sprint 2
+## Date:  2024-03-06 - 2024-03-20
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -12,70 +12,87 @@
 
 **Major Project Feature % completed to date**
 
-include here the list of major features of the project that are in scope to be completed by the end of the semester.  
-
-This is NOT a list of activities.  Activities change each week as they are completed.  These are the list of product features.  Product features do not change.  This list of features should remain the same for the entirety of the project, the only thing that will change will be the percentage complete.
-
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| Sign Up / Sign In | ✅ | 100% |
-| Edit/delete a item or set as used | ✅ | 100% |
-| Notification feature - notify the user when an item is about to expire | ✅ | 100% |
-| Barcode scanning  | ⛔️ | 0% |
-| Add expired item feature | 🔶 | 50% |
-| Estimation fetaure - estimates the expiration date based on the product category type | 🔶 | 25% |
-| ... | ✅ | 100% |
+| Sign Up  | ✅ | 100% |
+| Sign In with user preference | ✅ | 100% |
+| Room Listings and Posting | ⛔️ | 0% |
+| Matching Algorithm | ⛔️ | 0% |
+| In-App Chatting  | ⛔️ | 0% |
+| Profile Management | ⛔️ | 0% |
 
 
-## Current Project Status Summary:   (indicate here if the overall project is GREEN, AMBER or RED)
+## Current Project Status Summary:   ✅
 
-describe the overall status of the project, for example:  The project is close to complete, only fixing bugs. Enhancement of the product detail gathering is completed. We will test everything on development and then we will deploy it in production and run the final test.
+#### User Requirement Analysis of Roommate Finder
+- **Completion Status**: The User Requirement Analysis phase for the Roommate Finder app has been finalized. 
+
+#### Backend Development
+- **Spring Boot Backend Server with MySQL Database**
+  - **Completion Status**: The setup of the Spring Boot Backend server, integrated with a MySQL database, is complete. This backend infrastructure is designed to support the application's data storage, management, and retrieval needs
+
+- **Development of REST API for User Data Storage**
+  - **Completion Status**: The development of the REST API has started, focusing on storing user data securely and efficiently. This API will facilitate the communication between the frontend and the database, enabling seamless data flow and manipulation.
+  - **Next Steps**: Completion of the REST API development, followed by rigorous testing 
+
+#### Frontend Development
+- **App Running on Expo with Signup and Login Pages**
+  - **Completion Status**: The frontend of the app is operational on Expo, featuring fully functional signup and login pages. These pages are integrated with Firebase authentication to provide users with a secure and straightforward method to access the app.
 
 ## Team Status Summary:
-describe here in general what the team is focused on.  For example:
-The team will continue with the development of the expense report feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
+The team will continue with the development of the Profile Management feature, completing the REST API for storing the user data. Also, resolving any issues identified in the application.
 
 ## Team Goals for the upcoming week: 
-describe what are the goals of the team in the upcoming week, for example:
-- Integration of expense report feature on the front end.
-- Writing unit tests.
+a) Completing the REST API for storing the user data along with  additional fields that we discussed today
+
+b) Creating the REST API for storing the user preferences data
+
+c) Creating the MySQL tables and queries for both the above APIs
+
+
 
 
 ## Individual Team Member Status:
-describe what the team members are working on in the past week, how they are progressing, what they plan to do in the upcoming week.
+* **Himanshu Dagar**: a) Setting up the Spring Boot Backend server along with the MySQL database 
 
-* **Alice**: Working on the expense report feature. Writing unit testing.
+b) Started on developing the REST API for storing the user data
     
-  **Next week:** Deploy the expense report and write automated testing.
+  **Next week:** a) Completing the REST API for storing the user data along with  additional fields that we discussed today
 
-* **Bob**: Bug solving and writing unit test.
+b) Creating the REST API for storing the user preferences data
 
-  **Next week:** Continue Writing unit tests and Bug fixing.
+b) Creating the MySQL tables and queries for both the above APIs
 
-* **Carlos**: Worked on the Enhancing the product detail gathering.
+* **Jessica Patwa**: 1) Creation of Original JIRA board with epics and user stories
+2) User Requirement Analysis of Roommate Finder (Part 1) - main focus on following: Login Page, Profile Page , lifestyle & housing preferences collection
+3) weekly sprint meeting 14th Feb 
+4) sprint review meeting - 25th Feb 
+5) re creation of JIRA board (due to somebody put our original board to trash)
 
-  **Next week:**  Continue Writing unit tests and deploy the Enhancing the product detail gathering endpoint on staging.
+  **Next week:** 1) retrospective meeting of sprint 1 : 29th Feb (tentative)
+2) requirement analysis part 2 ( focus on Room Listings and Postings)
+3) requirement analysis part 3 ( focus on Communication tools-chatting page)
+4) weekly meetings- March 5 (tentative) 
+5) sprint review meeting ( 14 March) 
+6) retrospective meeting of sprint 2 (March 18)
 
-* **Divyesh**: Manually testing the application.
+* **Kartheek Reddy Bandi**: Created Login and Signup Page Authenticated with firebase
 
-  **Next week:** Resolve the issue that occurred on the pipeline. Then continue monitoring the pipelines and manual testing the 
-                 application.
+  **Next week:**  Creating settings page (FrontEnd)
 
-* **Emol**: Created project status reports. Conducted Status meetings with the team and ran the manual test on the 
-              features developed.
+* **Vaibhav Chauthe**: Work in progress on feed list ( home page ) - Backend
 
-  **Next week:** Trail of usability testing of the system. Updating final report.
+  **Next week:** work on Post feed API and get feed API (Backend)
+
+* **Vishwesh Malur Somashekar**: Creating user preference questions in signup page
+
+  **Next week:** creating Profile page (FrontEnd)
 
 ## Past week team activities:
-describe what the team activities were (meetings, discussions, etc)
-
-Description of activities in the past week, the date, and who was involved
-
-* Working group meeting (ALL) 04/15/2022
-* Pair programming & debugging (Bob & Carlos) 04/17/2022
+* Working group meeting (ALL) 03/19/2024
+* Pair programming (Karthik & Vishwesh) 02/26/2024
 
 ## Team Project Decisions:
-describe any major decisions taken by the team in the past week
 
 * No changes since last week
 
