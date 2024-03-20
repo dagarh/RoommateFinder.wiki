@@ -23,7 +23,20 @@
 
 
 ## Current Project Status Summary:   ✅
+#### User Requirement Analysis of Roommate Finder
+- **Completion Status**: The User Requirement Analysis phase for the Roommate Finder app has been finalized. 
 
+#### Backend Development
+a) Completed the REST API for storing the user data along with additional fields 
+
+b) Created the REST API for storing the user preferences data
+
+b) Created the MySQL tables and queries for both the above APIs
+  
+
+#### Frontend Development
+- **App Running on Expo with Signup and Login Pages**
+  - **Completion Status**: The frontend of the app is operational on Expo, featuring fully functional signup and login, profile, settings pages. These pages are integrated with Firebase authentication to provide users with a secure and straightforward method to access the app.
 
 
 ## Team Status Summary:
@@ -36,7 +49,7 @@ The team will continue with the development of the Profile Management feature, c
 3. Perform testing on the Post and Get Home page APIs to ensure functionality 
 
 ## Individual Team Member Status:
-* **Himanshu Dagar**: a) Completed the REST API for storing the user data along with additional fields that we discussed today
+* **Himanshu Dagar**: a) Completed the REST API for storing the user data along with additional fields 
 
 b) Created the REST API for storing the user preferences data
 
