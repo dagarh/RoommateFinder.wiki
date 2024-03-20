@@ -20,16 +20,19 @@
 ## High-level Context view
 Here is a sample view:
 
-<img width="909" alt="Screenshot 2024-02-06 at 5 10 31 PM" src="https://github.com/dagarh/RoommateFinder/assets/55580232/974eafbe-dff4-4fa4-b70c-939f6b292871">
+![high level diagram](https://github.com/dagarh/RoommateFinder/assets/55580232/4c7135b1-0160-406d-97f1-2904ddc9924c)
+
 
 # Container view
 
-![container update-new](https://github.com/dagarh/RoommateFinder/assets/55580232/bd0a6cb4-c45d-4918-9dbb-670bc962fb61)
+![container update-new1](https://github.com/dagarh/RoommateFinder/assets/55580232/235b655a-ddb4-4c07-b457-090fbac13b41)
+
 
 
 # System Context diagram
 
-![WhatsApp Image 2024-02-28 at 19 59 20_567029c8-new](https://github.com/dagarh/RoommateFinder/assets/55580232/7d344563-39e1-4d69-8776-b6b770b7beaa)
+![WhatsApp Image 2024-02-06 at 20 11 23_b3467491](https://github.com/dagarh/RoommateFinder/assets/55580232/1dd58bf3-e787-47d0-90b9-93849751ab22)
+
 
 # Non-functional requirements
 - Accessibility: Our solution will follow Web Content Accessibility Guidelines (WCAG) to ensure it's usable by as many people as possible
