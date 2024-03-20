@@ -1,5 +1,5 @@
 # Roommate Finder Status Update
-## END of Sprint 2
+## Mid of Sprint 2
 ## Date:  2024-03-06 - 2024-03-27
 ## Major Project Feature Summary:
 
@@ -27,7 +27,7 @@
 
 
 ## Team Status Summary:
-The team will continue with the development of the Profile Management feature, completing the REST API for storing the user data. Also, resolving any issues identified in the application.
+The team will continue with the development of the Profile Management feature, completing the REST API for storing the user preferences. Also, resolving any issues identified in the application.
 
 ## Team Goals for the upcoming week: 
 
@@ -60,17 +60,17 @@ b) Apart from that, I’ll also be creating API which can be used to fetch the u
 4) sprint review meeting 
 5) Creating JIRA stories for sprint 3 and ending sprint 2
 
-* **Kartheek Reddy Bandi**:  Created settings page (FrontEnd)
+* **Kartheek Reddy Bandi**:  Created settings page UI(FrontEnd)
 
-  **Next week:** work on navigation on settings page
+  **Next week:** Implement functionalities for settings page.
 
 * **Vaibhav Chauthe**: worked on Post Home page API and get Home page API (Backend)
 
   **Next week:** Testing the APIs for Home list (Backend)
 
-* **Vishwesh Malur Somashekar**: created Profile page (FrontEnd)
+* **Vishwesh Malur Somashekar**: created Profile page UI(FrontEnd)
 
-  **Next week:** Implement backend functionalities for settings page and profile page.
+  **Next week:** Implement functionalities for profile page.
 
 ## Past week team activities:
 * Working group meeting (ALL) 03/19/2024
