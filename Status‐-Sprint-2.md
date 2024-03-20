@@ -1,6 +1,6 @@
 # Roommate Finder Status Update
 ## END of Sprint 2
-## Date:  2024-03-06 - 2024-03-20
+## Date:  2024-03-06 - 2024-03-27
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -43,54 +43,53 @@
 The team will continue with the development of the Profile Management feature, completing the REST API for storing the user data. Also, resolving any issues identified in the application.
 
 ## Team Goals for the upcoming week: 
-a) Completing the REST API for storing the user data along with  additional fields that we discussed today
 
-b) Creating the REST API for storing the user preferences data
-
-c) Creating the MySQL tables and queries for both the above APIs
 
 
 
 
 ## Individual Team Member Status:
-* **Himanshu Dagar**: a) Setting up the Spring Boot Backend server along with the MySQL database 
+* **Himanshu Dagar**: a) Completed the REST API for storing the user data along with additional fields that we discussed today
 
-b) Started on developing the REST API for storing the user data
+b) Created the REST API for storing the user preferences data
+
+b) Created the MySQL tables and queries for both the above APIs
     
-  **Next week:** a) Completing the REST API for storing the user data along with  additional fields that we discussed today
+  **Next week:** a) To work on completing the REST API for saving the User Preferences based on the Kartheek’s feedback
 
-b) Creating the REST API for storing the user preferences data
+b) Apart from that, I’ll also be creating API which can be used to fetch the user profile data
 
-b) Creating the MySQL tables and queries for both the above APIs
+* **Jessica Patwa**: 1) retrospective meeting of sprint 1 
+2) requirement analysis part 2 ( focus on Room Listings and Postings) 
+3) weekly meetings 
+4) sprint review meeting 
+5)Creating JIRA stories for Sprint 2 and ending sprint 1
 
-* **Jessica Patwa**: 1) Creation of Original JIRA board with epics and user stories
-2) User Requirement Analysis of Roommate Finder (Part 1) - main focus on following: Login Page, Profile Page , lifestyle & housing preferences collection
-3) weekly sprint meeting 14th Feb 
-4) sprint review meeting - 25th Feb 
-5) re creation of JIRA board (due to somebody put our original board to trash)
 
-  **Next week:** 1) retrospective meeting of sprint 1 : 29th Feb (tentative)
-2) requirement analysis part 2 ( focus on Room Listings and Postings)
-3) requirement analysis part 3 ( focus on Communication tools-chatting page)
-4) weekly meetings- March 5 (tentative) 
-5) sprint review meeting ( 14 March) 
-6) retrospective meeting of sprint 2 (March 18)
+  **Next week:** 
+1) retrospective meeting of sprint 2 
+2) requirement analysis part 3 ( focus on Communication tools-chatting page) 
+3) weekly meetings
+4) sprint review meeting 
+5) Creating JIRA stories for sprint 3 and ending sprint 2
 
-* **Kartheek Reddy Bandi**: Created Login and Signup Page Authenticated with firebase
+* **Kartheek Reddy Bandi**:  Created settings page (FrontEnd)
 
-  **Next week:**  Creating settings page (FrontEnd)
+  **Next week:** work on navigation on settings page
 
-* **Vaibhav Chauthe**: Work in progress on feed list ( home page ) - Backend
+* **Vaibhav Chauthe**: worked on Post Home page API and get Home page API (Backend)
 
-  **Next week:** work on Post feed API and get feed API (Backend)
+  **Next week:** Testing the APIs for Home list (Backend)
 
-* **Vishwesh Malur Somashekar**: Creating user preference questions in signup page
+* **Vishwesh Malur Somashekar**: created Profile page (FrontEnd)
 
-  **Next week:** creating Profile page (FrontEnd)
+  **Next week:** test the profile page
 
 ## Past week team activities:
 * Working group meeting (ALL) 03/19/2024
 * Pair programming (Karthik & Vishwesh) 02/26/2024
+* Brainstorming 
+* retrospective meeting
 
 ## Team Project Decisions:
 
