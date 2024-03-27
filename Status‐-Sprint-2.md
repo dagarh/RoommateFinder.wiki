@@ -62,13 +62,16 @@ b) Apart from that, I’ll also created API which can be used to fetch the user�
 
 * **Jessica Patwa**: 
 1) Creating JIRA stories for sprint 3 and ending sprint 2
-2) retrospective meeting of sprint 2 
+2) Retrospective meeting for sprint 2 
+3) Weekly meetings management
+4) Requirement analysis part 2 ( Lifestyle & Housing Preferences Collection )
 
   **Next week:** 
 
-2) requirement analysis part 3 ( focus on Communication tools-chatting page) 
-3) weekly meetings
-4) sprint review meeting 
+1) Requirement analysis part 3 ( focus on Communication tools-chatting page ) 
+2) weekly meetings management
+3) user review meeting
+4) Update, review and follow up with JIRA user stories of sprint 3 with teammates
 
 
 * **Kartheek Reddy Bandi**:  Implemented functionalities for settings page.
