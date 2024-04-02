@@ -41,9 +41,9 @@
 The team will continue with the development of the Room Listings and Posting feature
 
 ## Team Goals for the upcoming week: 
-1. **API Integration and Testing:** 
-2. **API Development for User Matching:** 
-3. **UI Integration and API Integration:** 
+1. API Integration and Testing
+2. API Development for User Matching 
+3. UI Integration and API Integration 
  
 
 ## Individual Team Member Status:
