@@ -60,7 +60,11 @@ The team will continue with the development of the Room Listings and Posting fea
 3) user review meeting
 4) Update, review and follow up with JIRA user stories of sprint 3 with teammates
 
-  **Next week:** 
+  **Next week:** 1) Match the requirement analysis part 3 ( focus on Communication tools-chatting page ) with development
+2) Weekly sprint meeting
+3) User Review meeting
+4) End, review and follow up with JIRA user stories of sprint 3 with teammates
+5) Sprint Retrospective meeting end of Sprint 3
 
 
 
