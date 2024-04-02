@@ -16,9 +16,9 @@
 |:--|:--|:-- |
 | Sign Up  | ✅ | 100% |
 | Sign In with user preference | ✅ | 100% |
-| Room Listings and Posting | 🔶 | 50% |
+| Room Listings and Posting | 🔶 | 75% |
 | Matching Algorithm | 🔶 | 0% |
-| In-App Chatting  | ⛔️ | 0% |
+| In-App Chatting  |  🔶 | 0% |
 | Profile Management | ✅ | 100% |
 
 
@@ -28,7 +28,9 @@
 
 #### Backend Development
 
-  
+  1) enhancing the API for fetching user profile data
+
+2) creating the API for fetching the user preference data 
 
 #### Frontend Development
 - **App Running on Expo with Signup and Login Pages**
@@ -39,19 +41,19 @@
 The team will continue with the development of the Room Listings and Posting feature
 
 ## Team Goals for the upcoming week: 
-
-1. Complete the REST API for saving User Preferences and develop an API for fetching user profile data.
-2. Implement backend functionalities for settings page and profile page.
-3. Perform testing on the Post and Get Home page APIs to ensure functionality 
+1. **API Integration and Testing:** 
+2. **API Development for User Matching:** 
+3. **UI Integration and API Integration:** 
+ 
 
 ## Individual Team Member Status:
 * **Himanshu Dagar**: 1) enhancing the API for fetching user profile data
 
 2) creating the API for fetching the user preference data 
 
-3) Testing of these APIs
+
     
-  **Next week:** 
+  **Next week:** 1) Testing of above the APIs
 
 
 * **Jessica Patwa**: 
@@ -71,16 +73,16 @@ The team will continue with the development of the Room Listings and Posting fea
 
 * **Kartheek Reddy Bandi**:  1) developing in app chatting 
 
-  **Next week:** 
+  **Next week:** 1. developing in app chatting 
 2) posting vacant rooms
 
 * **Vaibhav Chauthe**: Users getting matched on basis of favorable roommates  info postings
 
-  **Next week:** 
+  **Next week:** working on api for sending and accepting request for matching users
 
 * **Vishwesh Malur Somashekar**:Ill be working on home page Ui
 
-  **Next week:**  
+  **Next week:**  integrating the user preference api to application
 
 ## Past week team activities:
 * Working group meeting (ALL) 04/02/2024
