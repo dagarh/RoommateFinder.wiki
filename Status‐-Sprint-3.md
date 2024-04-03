@@ -43,7 +43,7 @@ The team will continue with the development of the Room Listings and Posting fea
 ## Team Goals for the upcoming week: 
 1. API Integration and Testing
 2. API Development for User Matching 
-3. UI Integration and API Integration 
+3. Room Listings and Posting UI Integration  
  
 
 ## Individual Team Member Status:
@@ -80,9 +80,9 @@ The team will continue with the development of the Room Listings and Posting fea
 
   **Next week:** working on api for sending and accepting request for matching users
 
-* **Vishwesh Malur Somashekar**:Ill be working on home page Ui
+* **Vishwesh Malur Somashekar**:I'll be working on home page Ui
 
-  **Next week:**  integrating the user preference api to application
+  **Next week:**  integrating the user preference api and test
 
 ## Past week team activities:
 * Working group meeting (ALL) 04/02/2024
