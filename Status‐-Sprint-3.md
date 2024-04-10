@@ -47,11 +47,13 @@ The team will continue with the development of the Room Listings and Posting fea
  
 
 ## Individual Team Member Status:
-* **Himanshu Dagar**:1) Testing of above the APIs
+* **Himanshu Dagar**:1) Testing of the APIs
 
 
     
-  **Next week:** 
+  **Next week:** A) Setup the automation for test execution by leveraging the Github Actions
+
+B) Deploying local database to AWS
 
 
 * **Jessica Patwa**: 
@@ -77,11 +79,11 @@ The team will continue with the development of the Room Listings and Posting fea
 
 * **Vaibhav Chauthe**: worked on api for sending and accepting request for matching users
 
-  **Next week:** 
+  **Next week:** work on developing remaining apis for roommates matching and remaining test cases related to Room Listings and Posting page
 
 * **Vishwesh Malur Somashekar**:integrating the user preference api and test
 
-  **Next week:**  
+  **Next week:**  Work on In app chatting user interface 
 
 ## Past week team activities:
 * Working group meeting (ALL) 04/09/2024
