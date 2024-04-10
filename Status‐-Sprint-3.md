@@ -18,7 +18,7 @@
 | Sign In with user preference | ✅ | 100% |
 | Room Listings and Posting | 🔶 | 75% |
 | Matching Algorithm | 🔶 | 0% |
-| In-App Chatting  |  🔶 | 0% |
+| In-App Chatting  |  🔶 | 50% |
 | Profile Management | ✅ | 100% |
 
 
@@ -28,9 +28,9 @@
 
 #### Backend Development
 
-  1) enhancing the API for fetching user profile data
+  1) API Integrated and Testing
 
-2) creating the API for fetching the user preference data 
+2) created the API for fetching the user preference data 
 
 #### Frontend Development
 - **App Running on Expo with Signup and Login Pages**
@@ -38,12 +38,12 @@
 
 
 ## Team Status Summary:
-The team will continue with the development of the Room Listings and Posting feature
+The team will continue with the development of the in app chatting and Matching Algorithm
 
 ## Team Goals for the upcoming week: 
-1. API Integration and Testing
-2. API Development for User Matching 
-3. Room Listings and Posting UI Integration  
+A) Setup the automation for test execution by leveraging the Github Actions
+
+B) Deploying local database to AWS  
  
 
 ## Individual Team Member Status:
@@ -54,6 +54,8 @@ The team will continue with the development of the Room Listings and Posting fea
   **Next week:** A) Setup the automation for test execution by leveraging the Github Actions
 
 B) Deploying local database to AWS
+
+C) Work on the matching algorithm
 
 
 * **Jessica Patwa**: 
