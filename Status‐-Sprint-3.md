@@ -47,46 +47,45 @@ The team will continue with the development of the Room Listings and Posting fea
  
 
 ## Individual Team Member Status:
-* **Himanshu Dagar**: 1) enhancing the API for fetching user profile data
-
-2) creating the API for fetching the user preference data 
+* **Himanshu Dagar**:1) Testing of above the APIs
 
 
     
-  **Next week:** 1) Testing of above the APIs
+  **Next week:** 
 
 
 * **Jessica Patwa**: 
-1) Requirement analysis part 3 ( focus on Communication tools-chatting page ) 
-2) weekly meetings management
-3) user review meeting
-4) Update, review and follow up with JIRA user stories of sprint 3 with teammates
-
-  **Next week:** 1) Match the requirement analysis part 3 ( focus on Communication tools-chatting page ) with development
+1) Match the requirement analysis part 3 ( focus on Communication tools-chatting page ) with development
 2) Weekly sprint meeting
 3) User Review meeting
 4) End, review and follow up with JIRA user stories of sprint 3 with teammates
 5) Sprint Retrospective meeting end of Sprint 3
 
+  **Next week:** 1. Requirement analysis part 4 ( focus on Matching Algorithm )
+2. weekly meetings management
+3. user review meeting
+4. Create Sprint 4 user stories 
+5. Update, review and follow up with JIRA user stories of sprint 4 with teammates end of first week of sprint 4
 
 
 
-* **Kartheek Reddy Bandi**:  1) developing in app chatting 
 
-  **Next week:** 1. developing in app chatting 
+* **Kartheek Reddy Bandi**:  1. developing in app chatting 
 2) posting vacant rooms
 
-* **Vaibhav Chauthe**: Users getting matched on basis of favorable roommates  info postings
+  **Next week:** will work on posting rooms
 
-  **Next week:** working on api for sending and accepting request for matching users
+* **Vaibhav Chauthe**: worked on api for sending and accepting request for matching users
 
-* **Vishwesh Malur Somashekar**:I'll be working on home page Ui
+  **Next week:** 
 
-  **Next week:**  integrating the user preference api and test
+* **Vishwesh Malur Somashekar**:integrating the user preference api and test
+
+  **Next week:**  
 
 ## Past week team activities:
-* Working group meeting (ALL) 04/02/2024
-* Pair programming (Karthik & Vishwesh) 04/02/2024
+* Working group meeting (ALL) 04/09/2024
+* Pair programming (Karthik & Vishwesh) 04/09/2024
 
 ## Team Project Decisions:
 
