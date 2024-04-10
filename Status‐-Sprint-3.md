@@ -83,7 +83,7 @@ B) Deploying local database to AWS
 
 * **Vishwesh Malur Somashekar**:integrating the user preference api and test
 
-  **Next week:**  Work on In app chatting user interface 
+  **Next week:**  Work on the matching algorithm
 
 ## Past week team activities:
 * Working group meeting (ALL) 04/09/2024
