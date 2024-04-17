@@ -66,7 +66,11 @@ C) Work on the matching algorithm
 
 
   **Next week:** 
-
+1. Match the requirement analysis part 4 ( focus on Communication tools-chatting page ) with development
+2. Weekly sprint meeting
+3. User Review meeting
+4. End, review and follow up with JIRA user stories of sprint 4 with teammates
+5. Sprint Retrospective meeting end of Sprint 4
 
 
 * **Kartheek Reddy Bandi**:  worked on posting rooms
