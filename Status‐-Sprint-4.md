@@ -1,5 +1,5 @@
 # Roommate Finder Status Update
-## End of Sprint 3
+## Mid of Sprint 4
 ## Date:  2024-04-10 - 2024-04-24
 ## Major Project Feature Summary:
 
