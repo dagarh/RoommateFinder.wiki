@@ -18,7 +18,7 @@
 | Sign In with user preference | ✅ | 100% |
 | Room Listings and Posting | 🔶 | 75% |
 | Matching Algorithm | 🔶 | 50% |
-| In-App Chatting  |  🔶 | 50% |
+| In-App Chatting  |  🔶 | 70% |
 | Profile Management | ✅ | 100% |
 
 
@@ -38,23 +38,27 @@
 
 
 ## Team Status Summary:
-The team will continue with the development of the in app chatting and Matching Algorithm
+The team is left with adding filters in Home Page Ui to show posts based on user choices. And resolving bugs in the in-app chatting page. In regards to Matching Algorithm, team faced few hurdles while storing the user profile data in the api, and will show random profiles in the page. The matching algorithm will be added as a future improvements in the presentation.
+
+Brief testing of Home page UI is also pending
 
 ## Team Goals for the upcoming week: 
-A) Setup the automation for test execution by leveraging the Github Actions
+A) Fix the bugs in app chatting 
 
 B) Deploying local database to AWS  
+
+C) Display posts based on filters in Home page UI
  
 
 ## Individual Team Member Status:
 * **Himanshu Dagar**:A) Setup the automation for test execution by leveraging the Github Actions
 
-B) Deploying local database to AWS
 
-C) Work on the matching algorithm
 
     
-  **Next week:** 
+  **Next week:** A) Deploying local database to AWS
+
+B) Work on the matching algorithm
 
 
 * **Jessica Patwa**: 
@@ -66,24 +70,24 @@ C) Work on the matching algorithm
 
 
   **Next week:** 
-1. Match the requirement analysis part 4 ( focus on Communication tools-chatting page ) with development
+1. Work on Presentation
 2. Weekly sprint meeting
 3. User Review meeting
 4. End, review and follow up with JIRA user stories of sprint 4 with teammates
 5. Sprint Retrospective meeting end of Sprint 4
 
 
-* **Kartheek Reddy Bandi**:  worked on posting rooms
+* **Kartheek Reddy Bandi**:  worked on In app chatting
 
-  **Next week:** 
+  **Next week:** Fix the bugs in app chatting 
 
 * **Vaibhav Chauthe**: work on developing remaining apis for roommates matching and remaining test cases related to Room Listings and Posting page
 
-  **Next week:** 
+  **Next week:** write Test cases for matching feeds
 
-* **Vishwesh Malur Somashekar**:Work on the matching algorithm
+* **Vishwesh Malur Somashekar**:Work on the matching algorithm and Home page UI
 
-  **Next week:**  
+  **Next week:**  Display posts based on filters in Home page UI
 
 ## Past week team activities:
 * Working group meeting (ALL) 04/16/2024
