@@ -1,5 +1,5 @@
 # Roommate Finder Status Update
-## Mid of Sprint 4
+## End of Sprint 4
 ## Date:  2024-04-10 - 2024-04-24
 ## Major Project Feature Summary:
 
@@ -16,9 +16,9 @@
 |:--|:--|:-- |
 | Sign Up  | ✅ | 100% |
 | Sign In with user preference | ✅ | 100% |
-| Room Listings and Posting | 🔶 | 75% |
-| Matching Algorithm | 🔶 | 50% |
-| In-App Chatting  |  🔶 | 70% |
+| Room Listings and Posting | ✅ | 100% |
+| Matching Algorithm | ✅ | 100% |
+| In-App Chatting  |  ✅ | 100% |
 | Profile Management | ✅ | 100% |
 
 
@@ -90,7 +90,7 @@ B) Work on the matching algorithm
   **Next week:**  Display posts based on filters in Home page UI
 
 ## Past week team activities:
-* Working group meeting (ALL) 04/16/2024
+* Working group meeting (ALL) 04/23/2024
 * Pair programming (Karthik & Vishwesh) 04/16/2024
 
 ## Team Project Decisions:
