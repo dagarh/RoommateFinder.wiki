@@ -31,5 +31,3 @@ Matching with Potential Roommates
 Chatting and Finalizing Arrangements
 Features Showcased:
 This demo covers all the features of Roommate Finder, from account creation and profile customization to using the match-making algorithm and engaging in secure in-app chats.
-
-Enjoy a full demonstration of these features, and see how Roommate Finder can change the way you think about shared living. Don't forget to like, comment, and subscribe for more updates!
